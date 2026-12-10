@@ -3,52 +3,70 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>com.practice</groupId>
-    <artifactId>maven-devops-practice</artifactId>
-<version>1.0.0</version>
+    <!-- Project Information -->
+    <groupId>com.flipkarta</groupId>
+    <artifactId>flipkarta-jenkins</artifactId>
+    <version>1.0.0</version>
     <packaging>war</packaging>
+
+    <name>Flipkarta Jenkins DevOps Project</name>
+    <description>
+        CI/CD practice project using Jenkins, Maven, GitHub and Tomcat
+    </description>
+
+    <!-- Project Properties -->
     <properties>
         <maven.compiler.release>17</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <junit.version>5.10.2</junit.version>
     </properties>
 
+    <!-- Dependencies -->
     <dependencies>
+
+        <!-- JUnit 5: Unit Testing -->
         <dependency>
             <groupId>org.junit.jupiter</groupId>
             <artifactId>junit-jupiter</artifactId>
             <version>${junit.version}</version>
             <scope>test</scope>
         </dependency>
+
     </dependencies>
 
+    <!-- Build Configuration -->
     <build>
-<finalName>maven-devops-practice</finalName>
+
+        <finalName>flipkarta-jenkins</finalName>
+
         <plugins>
+
+            <!-- Java Compiler -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
                 <version>3.13.0</version>
             </plugin>
+
+            <!-- Unit Test Execution -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>
                 <version>3.2.5</version>
             </plugin>
-          <plugin>
-             <groupId>org.apache.maven.plugins</groupId>
-             <artifactId>maven-war-plugin</artifactId>
-	     <version>3.4.0</version>
-	    <configuration>
-        <archive>
-            <manifest>
-                <mainClass>com.practice.App</mainClass>
-            </manifest>
-        </archive>
-    </configuration>
-         </plugin>
+
+            <!-- WAR Packaging -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-war-plugin</artifactId>
+                <version>3.4.0</version>
+            </plugin>
+
         </plugins>
+
     </build>
+
 </project>
