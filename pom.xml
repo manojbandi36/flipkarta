@@ -12,14 +12,15 @@
     <version>1.0.0</version>
     <packaging>war</packaging>
 
-    <name>Flipkarta Jenkins DevOps Project</name>
+    <!-- <name>Flipkarta Jenkins DevOps Project</name> -->
+    <name> Flipkarta using Docker</name>
     <description>
-        CI/CD practice project using Jenkins, Maven, GitHub and Tomcat
+	    CI/CD practice project using <!--Jenkins-->Docker, Maven, GitHub and Tomcat
     </description>
 
     <!-- Project Properties -->
     <properties>
-        <maven.compiler.release>17</maven.compiler.release>
+        <maven.compiler.release>21</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <junit.version>5.10.2</junit.version>
     </properties>
@@ -40,7 +41,7 @@
     <!-- Build Configuration -->
     <build>
 
-        <finalName>flipkarta-jenkins</finalName>
+        <finalName>flipkarta</finalName>
 
         <plugins>
 
